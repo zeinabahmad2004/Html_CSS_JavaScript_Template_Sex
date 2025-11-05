@@ -1,0 +1,40 @@
+body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    text-align: center;
+}
+.container h1{
+    font-size: 50px;
+    padding: 0;
+}
+.container .number{
+    font-size: 40px;
+    font-weight: 400;
+}
+.container .buttons .minus{
+    background-color: orangered;
+    border: 0;
+    color: white;
+    padding: 0px 15px ;
+    font-size: 20px;
+    border-radius: 2px;
+}
+.container .buttons .reset {
+    background-color: grey;
+    border: 0;
+    color: white;
+    padding: 0px 15px;
+    font-size: 20px;
+}
+.container .buttons .plus {
+    background-color: green;
+    border: 0;
+    color: white;
+    padding: 0px 15px;
+    font-size: 20px;
+}
